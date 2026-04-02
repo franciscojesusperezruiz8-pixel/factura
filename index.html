@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Facturación Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>💼 Facturación Pro</h1>
+  </header>
+
+  <div class="grid">
+
+    <!-- FACTURA -->
+    <div class="card">
+      <h2>Nueva Factura</h2>
+
+      <input type="text" id="cliente" placeholder="Cliente">
+
+      <div class="form">
+        <input type="text" id="producto" placeholder="Producto">
+        <input type="number" id="cantidad" placeholder="Cant.">
+        <input type="number" id="precio" placeholder="Precio">
+        <button onclick="agregarProducto()">+</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cant</th>
+            <th>Precio</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+      </table>
+
+      <h3>Total: $<span id="total">0</span></h3>
+
+      <button class="btn-guardar" onclick="guardarFactura()">Guardar</button>
+    </div>
+
+    <!-- HISTORIAL -->
+    <div class="card">
+      <h2>Historial</h2>
+      <div id="historial"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
